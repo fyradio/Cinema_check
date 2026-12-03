@@ -995,5 +995,16 @@
   },
   "thumb": "posters/thumb/tt34748116.webp",
   "thumbFrom": "posters/full/tt34748116-zh.jpg"
+ },
+ "n168puck": {
+  "zh": {
+   "file": "posters/full/n168puck-zh.jpg",
+   "w": 430,
+   "h": 572,
+   "bytes": 62796,
+   "src": "https://www.unicornpopcorn.com.tw/ForVsWeb/upload/film/film_20261130003.jpg"
+  },
+  "thumb": "posters/thumb/n168puck.webp",
+  "thumbFrom": "posters/full/n168puck-zh.jpg"
  }
 }
