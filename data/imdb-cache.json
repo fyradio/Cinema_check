@@ -660,5 +660,58 @@
  "amazarashiliveincinemamusicbearslife": {
   "id": "",
   "checked": 1796717725715
+ },
+ "無處安放我的雙眼": {
+  "id": "tt43663820",
+  "title": "Nowhere to Lay My Eyes",
+  "year": 2026,
+  "image": "https://m.media-amazon.com/images/M/MV5BODRmOGYxM2YtYTliNi00ODMzLTg3YmYtMTM5MWZkZjNhYWQ5XkEyXkFqcGc@._V1_.jpg",
+  "checked": 1796802262190
+ },
+ "屍變終夜": {
+  "id": "tt28821371",
+  "title": "MadS",
+  "year": 2024,
+  "image": "https://m.media-amazon.com/images/M/MV5BNTg2Yzk1NGQtYzhhYS00YWI4LWFmYTAtNmI5ZmM5MzczNWY5XkEyXkFqcGc@._V1_.jpg",
+  "checked": 1796802262657
+ },
+ "紐約古書店尋寶記": {
+  "id": "tt9355194",
+  "title": "The Booksellers",
+  "year": 2019,
+  "image": "https://m.media-amazon.com/images/M/MV5BMjg4MTI5MzAtNTA1Ny00YmY4LWJmMTQtYzgxNGQ2ZjQwN2YyXkEyXkFqcGc@._V1_.jpg",
+  "checked": 1796802263561
+ },
+ "mission歌劇般的潛入搜查官": {
+  "id": "tt9603208",
+  "title": "Mission: Impossible - The Final Reckoning",
+  "year": 2025,
+  "image": "https://m.media-amazon.com/images/M/MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_.jpg",
+  "checked": 1796802265568
+ },
+ "暴雪": {
+  "id": "tt34380971",
+  "title": "White Blast",
+  "year": 2026,
+  "image": "https://m.media-amazon.com/images/M/MV5BZDgyNjExYTYtZGE1NS00Mzk0LWE5NDMtYTM4ZjUwMjkxYjQ5XkEyXkFqcGc@._V1_.jpg",
+  "checked": 1796802266429
+ },
+ "燕尾蝶4k全新修復版": {
+  "id": "",
+  "checked": 1796802267418
+ },
+ "奧德賽": {
+  "id": "tt33764258",
+  "title": "The Odyssey",
+  "year": 2026,
+  "image": "https://m.media-amazon.com/images/M/MV5BNTcyNmJlZmQtNDUwYy00NDBjLTg1NGQtYTY2Y2UxMWM3NmI1XkEyXkFqcGc@._V1_.jpg",
+  "checked": 1796802267840
+ },
+ "沙丘": {
+  "id": "tt1160419",
+  "title": "Dune",
+  "year": 2021,
+  "image": "https://m.media-amazon.com/images/M/MV5BNWIyNmU5MGYtZDZmNi00ZjAwLWJlYjgtZTc0ZGIxMDE4ZGYwXkEyXkFqcGc@._V1_.jpg",
+  "checked": 1796802268270
  }
 }
