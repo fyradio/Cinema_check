@@ -1166,5 +1166,15 @@
   "thumb": "posters/thumb/tt35683770.webp",
   "thumbFrom": "posters/full/tt35683770-zh.jpg"
  },
- "n1m6nz5m": {}
+ "n1m6nz5m": {
+  "zh": {
+   "file": "posters/full/n1m6nz5m-zh.jpg",
+   "w": 700,
+   "h": 1000,
+   "bytes": 149317,
+   "src": "https://www.unicornpopcorn.com.tw/ForVsWeb/upload/film/film_20261208001.jpg"
+  },
+  "thumb": "posters/thumb/n1m6nz5m.webp",
+  "thumbFrom": "posters/full/n1m6nz5m-zh.jpg"
+ }
 }
