@@ -756,11 +756,11 @@
  },
  "b音樂劇刀劍亂舞真劍亂舞祭2026現場直播": {
   "id": "",
-  "checked": 1797879618700
+  "checked": 1797967347341
  },
  "taeyeonconcertflyinseoul現場直播": {
   "id": "",
-  "checked": 1797879620295
+  "checked": 1797967354742
  },
  "辛亥隧道": {
   "id": "tt46653515",
@@ -786,5 +786,54 @@
  "nctwish2ndconcerttour‘intothewishface": {
   "id": "",
   "checked": 1797939655308
+ },
+ "鼠門秀": {
+  "id": "tt26923383",
+  "title": "Decorado",
+  "year": 2025,
+  "image": "https://m.media-amazon.com/images/M/MV5BNWE0NTI1MGItNDE1ZS00ZDQwLWEwZDgtODg2ZTRkMzZlOTc1XkEyXkFqcGc@._V1_.jpg",
+  "checked": 1797967348234
+ },
+ "狂風呼嘯之地": {
+  "id": "tt35933404",
+  "title": "Balandrau: Where the Fierce Wind Blew",
+  "year": 2026,
+  "image": "https://m.media-amazon.com/images/M/MV5BNWNlMGYzYjktMDRiMi00YTljLTgyM2ItYjk0ZjQ1OTJiODJmXkEyXkFqcGc@._V1_.jpg",
+  "checked": 1797967349021
+ },
+ "滄海琴聲": {
+  "id": "tt30388264",
+  "title": "The Violinist",
+  "year": 2026,
+  "image": "https://m.media-amazon.com/images/M/MV5BMWE5YWNjN2UtZDY5ZS00NjM5LThkNjYtNWUwZTY2NTEyNGVkXkEyXkFqcGc@._V1_.jpg",
+  "checked": 1797967349954
+ },
+ "鬼夜班": {
+  "id": "tt34663597",
+  "title": "Sleep No More",
+  "year": 2026,
+  "image": "https://m.media-amazon.com/images/M/MV5BMzM1ZDJhYzYtNmU2OS00MGEyLWFhNjMtNjE2NjdlZGIwMGU0XkEyXkFqcGc@._V1_.jpg",
+  "checked": 1797967350736
+ },
+ "情慾下的自尊終戀": {
+  "id": "tt16911616",
+  "title": "Animal Friends",
+  "year": 2027,
+  "image": "https://m.media-amazon.com/images/M/MV5BMjQ4NjkxZDUtN2EyMC00ODAyLWFiY2MtYmU1YTI2Yzg4ZGFmXkEyXkFqcGc@._V1_.jpg",
+  "checked": 1797967351549
+ },
+ "時薪三百圓的死神": {
+  "id": "tt48311169",
+  "title": "Part-Time Death Angel",
+  "year": 2026,
+  "image": "https://m.media-amazon.com/images/M/MV5BYTk0MGI2NGQtMjU5MS00OGM4LWJlMTgtMDAzMjEzYTExODIyXkEyXkFqcGc@._V1_.jpg",
+  "checked": 1797967352582
+ },
+ "東京教父4k數位修復版": {
+  "id": "tt0388473",
+  "title": "Tokyo Godfathers",
+  "year": 2003,
+  "image": "https://m.media-amazon.com/images/M/MV5BNmEzNDcwYzQtMzM0Zi00YWYxLTkzOWEtY2Y0ZTJiNDVjM2NkXkEyXkFqcGc@._V1_.jpg",
+  "checked": 1797967352998
  }
 }
