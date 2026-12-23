@@ -752,7 +752,7 @@
  },
  "五月天5525大電影昨日重現": {
   "id": "",
-  "checked": 1797911858508
+  "checked": 1798025483138
  },
  "b音樂劇刀劍亂舞真劍亂舞祭2026現場直播": {
   "id": "",
@@ -835,5 +835,19 @@
   "year": 2003,
   "image": "https://m.media-amazon.com/images/M/MV5BNmEzNDcwYzQtMzM0Zi00YWYxLTkzOWEtY2Y0ZTJiNDVjM2NkXkEyXkFqcGc@._V1_.jpg",
   "checked": 1797967352998
+ },
+ "復仇者聯盟末日崛起彩蛋版": {
+  "id": "tt21357150",
+  "title": "Avengers: Doomsday",
+  "year": 2026,
+  "image": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_.jpg",
+  "checked": 1798025483510
+ },
+ "見晴世代": {
+  "id": "tt36579933",
+  "title": "Brand New Landscape",
+  "year": 2025,
+  "image": "https://m.media-amazon.com/images/M/MV5BM2RkYjk3YWEtYjc3ZS00OGVkLWIxODEtODkxNGU3YTA0MDg1XkEyXkFqcGc@._V1_.jpg",
+  "checked": 1798025484386
  }
 }
