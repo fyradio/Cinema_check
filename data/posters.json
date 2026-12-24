@@ -1322,6 +1322,27 @@
   "thumb": "posters/thumb/tt36579933.webp",
   "thumbFrom": "posters/full/tt36579933-zh.jpg"
  },
- "nbxfi77": {},
- "nsvzcw2": {}
+ "nbxfi77": {
+  "zh": {
+   "file": "posters/full/nbxfi77-zh.jpg",
+   "w": 3017,
+   "h": 3771,
+   "bytes": 397044,
+   "src": "https://www.unicornpopcorn.com.tw/ForVsWeb/upload/film/film_20261215001.jpg"
+  },
+  "thumb": "posters/thumb/nbxfi77.webp",
+  "thumbFrom": "posters/full/nbxfi77-zh.jpg"
+ },
+ "nsvzcw2": {
+  "zh": {
+   "file": "posters/full/nsvzcw2-zh.jpg",
+   "w": 3017,
+   "h": 3771,
+   "bytes": 397044,
+   "src": "https://www.unicornpopcorn.com.tw/ForVsWeb/upload/film/film_20261215002.jpg"
+  },
+  "thumb": "posters/thumb/nsvzcw2.webp",
+  "thumbFrom": "posters/full/nsvzcw2-zh.jpg"
+ },
+ "n1b9shvf": {}
 }
