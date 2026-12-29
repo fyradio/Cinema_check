@@ -288,7 +288,7 @@
  },
  "角落小夥伴從天而降的雲之冒險": {
   "id": "",
-  "checked": 1798457641110
+  "checked": 1798551303186
  },
  "重返巔峰北壁": {
   "id": "tt49610505",
@@ -500,11 +500,11 @@
  },
  "s舞台刀劍亂舞陽傳現場直播": {
   "id": "",
-  "checked": 1798457639927
+  "checked": 1798551301990
  },
  "m舞台刀劍亂舞陽傳現場直播": {
   "id": "",
-  "checked": 1798457640513
+  "checked": 1798551302616
  },
  "thealfee3000premiumonenightencore現場直播": {
   "id": "",
@@ -659,7 +659,7 @@
  },
  "amazarashiliveincinemamusicbearslife": {
   "id": "",
-  "checked": 1798457643107
+  "checked": 1798551308006
  },
  "無處安放我的雙眼": {
   "id": "tt43663820",
@@ -785,7 +785,7 @@
  },
  "nctwish2ndconcerttour‘intothewishface": {
   "id": "",
-  "checked": 1798457641711
+  "checked": 1798551306706
  },
  "鼠門秀": {
   "id": "tt26923383",
@@ -852,11 +852,11 @@
  },
  "d1hololiverecordsmusicstage2027現場直播": {
   "id": "",
-  "checked": 1798457639313
+  "checked": 1798551301350
  },
  "d2hololiverecordsmusicstage2027現場直播": {
   "id": "",
-  "checked": 1798457638078
+  "checked": 1798551300179
  },
  "2027superjuniordelivetourdestivalt": {
   "id": "",
@@ -868,5 +868,40 @@
   "year": 2018,
   "image": "",
   "checked": 1798392295688
+ },
+ "年輕歲月": {
+  "id": "tt34895535",
+  "title": "Nimrods",
+  "year": 2025,
+  "image": "https://m.media-amazon.com/images/M/MV5BOTFhZDQxMzgtZmI5Mi00ZTBjLWFiNjEtMzQ0M2RkNmMyNDUzXkEyXkFqcGc@._V1_.jpg",
+  "checked": 1798551303544
+ },
+ "正義女聲": {
+  "id": "tt50931084",
+  "title": "First Voice",
+  "year": 2026,
+  "image": "https://m.media-amazon.com/images/M/MV5BOTFhZjhmZTgtNTYzMS00MWY1LWI3NmEtMTgxNTI4NWM2MzJmXkEyXkFqcGc@._V1_.jpg",
+  "checked": 1798551304189
+ },
+ "擺佈": {
+  "id": "tt34378250",
+  "title": "Pendulum",
+  "year": 2026,
+  "image": "https://m.media-amazon.com/images/M/MV5BMGQ1OWE4MDgtODc1MS00MjRmLWI2NGItOWFjN2FmMzVkMGYyXkEyXkFqcGc@._V1_.jpg",
+  "checked": 1798551304920
+ },
+ "西元0年": {
+  "id": "tt34491649",
+  "title": "Zero A.D.: The Birth of Christ",
+  "year": 2026,
+  "image": "https://m.media-amazon.com/images/M/MV5BZTgzOGI2MjgtZDg3NC00NDI4LWIwYTAtZjc1OTNhZjk0Y2Y2XkEyXkFqcGc@._V1_.jpg",
+  "checked": 1798551305746
+ },
+ "憤怒鳥玩電影3全家總動員": {
+  "id": "tt32557122",
+  "title": "The Angry Birds Movie 3",
+  "year": 2026,
+  "image": "https://m.media-amazon.com/images/M/MV5BNjk4N2IwMzUtZDI2Ny00NTE2LTk4ZTMtODVhYjU2YjUwZDM5XkEyXkFqcGc@._V1_.jpg",
+  "checked": 1798551306109
  }
 }
