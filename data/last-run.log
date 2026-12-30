@@ -1,22 +1,190 @@
-威秀 LK：101 場
-威秀 NL：207 場
-威秀 QS：120 場
-威秀 TX：113 場
-威秀 MU：88 場
-威秀 MUC：9 場
-威秀 TP：207 場
-威秀 BQ：119 場
-威秀 GM：119 場
-威秀 HU：165 場
-威秀 TY：203 場
-威秀 TG：45 場
-威秀 BC：102 場
-威秀 HS：103 場
-威秀 HSGC：16 場
-威秀 TF：89 場
-威秀 KS：200 場
-威秀 KSGC：21 場
-威秀電影頁：片單 58 部，這些影城有上映的 51 部
-百老匯：8 部、73 場，算了 69 場座位；座位代碼統計 {"+/N":7195,"-/N":145,"0/N":6329,"1/N":190}
-威秀時段底色統計：{"|rgba(0, 0, 0, 0)|rgb(239, 239, 239)|":2009}
-IMDb 評分：37/44 部有分數
+威秀 LK：93 場
+威秀 NL：183 場
+威秀 QS：106 場
+威秀 TX：104 場
+威秀 MU：81 場
+威秀 MUC：8 場
+威秀 TP：192 場
+威秀 BQ：109 場
+威秀 GM：110 場
+威秀 HU：151 場
+威秀 TY：201 場
+威秀 TG：41 場
+威秀 BC：96 場
+威秀 HS：99 場
+威秀 HSGC：15 場
+威秀 TF：82 場
+威秀 KS：181 場
+威秀 KSGC：19 場
+威秀電影頁：片單 55 部，這些影城有上映的 50 部
+威秀電影頁 9193 失敗：page.goto: net::ERR_ABORTED at https://www.vscinemas.com.tw/film/detail.aspx?id=9193
+Call log:
+  - navigating to "https://www.vscinemas.com.tw/film/detail.aspx?id=9193", waiting until "domcontentloaded"
+
+威秀電影頁 9091 失敗：page.goto: net::ERR_ABORTED at https://www.vscinemas.com.tw/film/detail.aspx?id=9091
+Call log:
+  - navigating to "https://www.vscinemas.com.tw/film/detail.aspx?id=9091", waiting until "domcontentloaded"
+
+威秀電影頁 5515 失敗：page.goto: net::ERR_ABORTED at https://www.vscinemas.com.tw/film/detail.aspx?id=5515
+Call log:
+  - navigating to "https://www.vscinemas.com.tw/film/detail.aspx?id=5515", waiting until "domcontentloaded"
+
+威秀電影頁 9173 失敗：page.goto: net::ERR_ABORTED at https://www.vscinemas.com.tw/film/detail.aspx?id=9173
+Call log:
+  - navigating to "https://www.vscinemas.com.tw/film/detail.aspx?id=9173", waiting until "domcontentloaded"
+
+威秀電影頁 7639 失敗：page.goto: net::ERR_ABORTED at https://www.vscinemas.com.tw/film/detail.aspx?id=7639
+Call log:
+  - navigating to "https://www.vscinemas.com.tw/film/detail.aspx?id=7639", waiting until "domcontentloaded"
+
+威秀電影頁 9168 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9177 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9176 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9080 失敗：page.goto: net::ERR_ABORTED at https://www.vscinemas.com.tw/film/detail.aspx?id=9080
+Call log:
+  - navigating to "https://www.vscinemas.com.tw/film/detail.aspx?id=9080", waiting until "domcontentloaded"
+
+威秀電影頁 9086 失敗：page.goto: net::ERR_ABORTED at https://www.vscinemas.com.tw/film/detail.aspx?id=9086
+Call log:
+  - navigating to "https://www.vscinemas.com.tw/film/detail.aspx?id=9086", waiting until "domcontentloaded"
+
+威秀電影頁 9207 失敗：page.goto: net::ERR_ABORTED at https://www.vscinemas.com.tw/film/detail.aspx?id=9207
+Call log:
+  - navigating to "https://www.vscinemas.com.tw/film/detail.aspx?id=9207", waiting until "domcontentloaded"
+
+威秀電影頁 9182 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9166 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9161 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9090 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9179 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9187 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9180 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9175 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9160 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 4728 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9192 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9188 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9157 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9148 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9152 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9126 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9141 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9127 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9121 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9139 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9106 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 7142 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9079 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9116 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9053 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9108 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9113 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9103 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9075 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9073 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+威秀電影頁 9016 失敗：page.waitForSelector: Timeout 20000ms exceeded.
+Call log:
+  - waiting for locator('.titleArea h1') to be visible
+
+百老匯：10 部、277 場，算了 156 場座位；座位代碼統計 {"+/N":16633,"-/N":332,"0/N":14967,"1/N":230}
+威秀時段底色統計：{"|rgba(0, 0, 0, 0)|rgb(239, 239, 239)|":581}
+IMDb 評分：36/43 部有分數
