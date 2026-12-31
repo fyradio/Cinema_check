@@ -1400,5 +1400,16 @@
   },
   "thumb": "posters/thumb/tt32557122.webp",
   "thumbFrom": "posters/full/tt32557122-zh.jpg"
+ },
+ "tt54192751": {
+  "zh": {
+   "file": "posters/full/tt54192751-zh.jpg",
+   "w": 605,
+   "h": 863,
+   "bytes": 369951,
+   "src": "https://www.unicornpopcorn.com.tw/ForVsWeb/upload/film/film_20261222014.jpg"
+  },
+  "thumb": "posters/thumb/tt54192751.webp",
+  "thumbFrom": "posters/full/tt54192751-zh.jpg"
  }
 }
